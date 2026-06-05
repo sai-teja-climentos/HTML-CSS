@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Formatting  Tags-->
+    <!-- <u></u> -->
+    <!-- <i></i> -->
+    <!-- <b></b> -->
+    <!-- <mark></mark> -->
+    <!-- <sub></sub> -->
+    <!-- <sup></sup> -->
+    <!-- <small></small> -->
+    <!-- <big></big> -->
+    <!-- <s></s> -->
+
+    <p>
+        <u>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</u> <i>Repudiandae sapiente, quis earum,
+            spernatur fugit voluptatibus,</i> <b>ut molestiae nulla nobis voluptates error! Optio ducimus sapiente </b>
+        <mark>reiciendis incidunt! Libero dolorem aliquam minus?</mark>
+        <br>
+        <br>
+        <br>
+
+
+        <sub>Lorem ipsum dolor sit amet consectetur adipisicing elit.</sub> <sup>Itaque illo hic quidem aperiam eius
+            ipsum nisi.
+            Recusandae sint rem,</sup> <small>minima fuga reprehenderit optio corporis, ipsam nostrum dolor, ratione
+            porro quas.</small>
+        <br>
+        <br>
+        <br>
+
+
+
+        <big>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod ratione ullam molestias quidem voluptates,
+            nostrum, </big>
+        <s>totam dolorum minima eos beatae et eum odio neque delectus repellendus veniam praesentium perferendis
+            distinctio? </s>
+
+    </p>
+
+    <br>
+    <br>
+    <br>
+
+    <a href="https://www.flipkart.com/" target="_blank">
+        Flipkart
+    </a>
+
+    <br>
+    <br>
+    <br>
+
+    <a href="mailto:sait6902@gmail.com" target="_blank">
+        Open mail
+    </a>
+
+    <br>
+    <br>
+    <br>
+    <a href="mailto:sait6902@gmail.com" target="_blank">
+        <button>
+            Open mail
+        </button>
+    </a>
+    <br>
+    <br>
+    <br>
+
+    <table border>
+        <caption>Student_Detaitls</caption>
+        <tr>
+            <th>Student_id</th>
+            <th colspan="2">Student_Name</th>
+            <th>Student_Age</th>
+            <th>Student_Gender</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>RAM</td>
+            <td>Load</td>
+            <td>22</td>
+            <td>Male</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>SAM</td>
+            <td>Man</td>
+            <td>24</td>
+            <td>Male</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>TOM</td>
+            <td>Sud</td>
+            <td>22</td>
+            <td>Male</td>
+        </tr>
+
+
+
+    </table>
+
+    <br>
+    <br>
+    <br>
+
+    <ol>
+        <li>
+            Java
+        </li>
+        <li>
+            Python
+        </li>
+        <li>
+            C
+        </li>
+        <li>
+            C+
+        </li>
+    </ol>
+
+    <ol type="A">
+        <li>
+            Java
+        </li>
+        <li>
+            Python
+        </li>
+        <li>
+            C
+        </li>
+        <li>
+            C+
+        </li>
+    </ol>
+
+
+    <ol type="a">
+        <li>
+            Java
+        </li>
+        <li>
+            Python
+        </li>
+        <li>
+            C
+        </li>
+        <li>
+            C+
+        </li>
+    </ol>
+
+
+    <ul>
+        <li>
+            Java
+        </li>
+        <li>
+            Python
+        </li>
+        <li>
+            C
+        </li>
+        <li>
+            C+
+        </li>
+    </ul>
+
+
+
+
+    <iframe src="https://www.flipkart.com/" height="250px" width="100%"></iframe>
+
+
+    <form>
+
+        <label>Name</label>
+        <input type="text" required><br><br><br>
+
+        <label>Email</label>
+        <input type="email" required><br><br><br>
+
+        <label>Phone</label>
+        <input type="text" required><br><br><br>
+        <button>Testing</button>
+
+    </form>
+
+
+
+
+
+
+
+</body>
+
+</html>
