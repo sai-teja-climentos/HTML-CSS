@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>
+            Skills
+        </label>
+        
+        
+        <br> <br>
+        <input type="checkbox">
+        <label>Java</label> <br> 
+        <input type="checkbox">
+        <label>Python</label> <br>
+        <input type="checkbox">
+        <label>JS</label> <br>
+        <input type="checkbox">
+        <label>SQL</label><br> <br> <br>
+
+        <input type="submit">
+
+    </form>
+
+<br> <br> <br> 
+
+    <form>
+        <label>
+            Skills
+        </label>
+        
+        
+        <br> <br>
+        <input type="radio">
+        <label>Java</label> 
+        <input type="radio">
+        <label>Python</label> 
+        <input type="radio">
+        <label>JS</label> 
+        <input type="radio">
+        <label>SQL</label><br> <br> <br>
+
+        <input type="submit">
+
+    </form>
+
+
+<br> <br> <br> 
+
+<section>
+
+<label>Year Of Graduation</label>
+<input list="YOG">
+<datalist id="YOG" >
+<option>2020</option>
+<option>2021</option>
+<option>2022</option>
+<option>2023</option>
+<option>2024</option>
+<option>2025</option>
+<option>ABCD</option>
+</datalist>
+
+</section>
+
+
+<br>
+<br>
+<br>
+
+<form>
+<label for="Uname" >Username</label>
+<input type="text"
+       id ="Uname"
+       required
+       pattern="[a-zA-Z]{3,8}"        
+>    
+<input type="submit">  
+
+</form>
+
+
+<br>
+<br>
+<br>
+
+
+<form>
+<fieldset>
+    <legend>Preson_defails</legend>
+<label for="" >Email</label>
+
+<!-- use123_@gmail.com -->
+
+<input type="email"
+       id="email" 
+       required pattern="[a-z0-9_.]+@[a-z]+\.[a-z]{2,}">
+
+<input type="submit">
+
+</form>
+</fieldset>
+
+
+
+
+
+
+
+
+</body>
+</html>
