@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <style>
+        .container {
+            display: flex;
+            flex-direction: row;
+            background-color: aqua;
+            justify-content: center;
+
+        }
+
+        .item {
+            padding: 10px;
+            /* border: solid 1px red; */
+            margin: 5px;
+
+        }
+
+        .line-1 {
+            font-size: 50px;
+            margin: 5px;
+        }
+
+        .line-2 {
+            font-size: 25px;
+            margin: 5px;
+        }
+
+        .input_box {
+            font-size: 20px;
+            margin: 5px;
+            width: 90%;
+            height: 30px;
+            border-radius: 7px;
+            padding: 10px;
+            border: solid 1px black;
+
+        }
+
+        .button-1 {
+            font-size: 20px;
+            margin: 5px;
+            width: 96%;
+            /* height: 30px; */
+            border-radius: 7px;
+            padding: 15px;
+            background-color: rgb(255, 202, 32);
+            color: rgb(0, 0, 0);
+            border: none;
+
+        }
+    </style>
+
+
+    <div class="container">
+
+        <div class="item">
+
+            <p class="line-1">India’s #1 <br>
+                Ride-hailing App
+            </p>
+            <p class="line-2">Quick, Affordable rides at your doorstep</p>
+
+            <input class="input_box" placeholder="Enter Pickup Location"><br>
+            <input class="input_box" placeholder="Enter Drop Location"><br>
+
+            <button class="button-1">Book Ride</button>
+
+
+
+        </div>
+        <div class="item">
+
+            <img width="600" height="350" src="/batch-11/banner_image_new.png">
+
+        </div>
+
+    </div>
+
+
+
+
+</body>
+
+</html>
